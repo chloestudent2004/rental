@@ -10,7 +10,7 @@
 <div style="background-color:#a34d39; color:white; padding:22px;">
     <div style="max-width:850px; margin:auto;">
         <p style="font-size:34px; font-weight:bold; margin:0;">Scotland in Numbers</p>
-        <p style="font-size:15px; margin:4px 0;">Data journalism | Scotland | Rent control | <a href="index.html" style="color:white;">Rail travel</a></p>
+        <p style="font-size:15px; margin:4px 0;">Data journalism | Scotland | Rent control |</p>
     </div>
 </div>
 
