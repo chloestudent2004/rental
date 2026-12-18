@@ -1,5 +1,6 @@
 <html>
 <head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Scotland in Numbers - Rent control</title>
 </head>
@@ -9,8 +10,7 @@
 <div style="background-color:#a34d39; color:white; padding:22px;">
     <div style="max-width:850px; margin:auto;">
         <p style="font-size:34px; font-weight:bold; margin:0;">Scotland in Numbers</p>
-        <p style="font-size:15px; margin:4px 0;">Data journalism | Scotland | Rent control</p>
-        <p style="font-size:15px; margin:8px 0 0;"><a href="index.html" style="color:white;">Rail travel</a> | Rent control</p>
+        <p style="font-size:15px; margin:4px 0;">Data journalism | Scotland | Rent control | <a href="index.html" style="color:white;">Rail travel</a></p>
     </div>
 </div>
 
@@ -44,17 +44,13 @@
 <p>Matt Mulderrig, an official at Argyll and Bute council, described its private rental sector as “exceptionally fragile”, telling MSPs that competition from holiday lets is restricting supply.</p>
 <p>How much tenants earn will also influence councils’ recommendations. The Scottish government has not prescribed a single affordability threshold, leaving authorities to assess what households can reasonably be expected to pay.</p>
 <p>Paul Wood, Glasgow City Council’s housing strategy manager, told MSPs that information on household incomes was “just as important as the rental data”.</p>
-<div style="display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start; margin:24px 0;">
-<div style="flex:2 1 240px; min-width:0;">
 <p>Although rental growth in Glasgow has slowed, Citylets’ rental index shows that rents remain more than twice their level at the beginning of 2008. The index remained unchanged between the third quarters of 2025 and 2026.</p>
 <p>In Greater Glasgow, had average two-bedroom rents kept pace with inflation since 2010, they would now stand at about £900 a month, rather than £1,119.</p>
 <p>For a household paying the average rent, that difference amounts to more than £2,600 a year.</p>
-</div>
 
-<div style="flex:3 1 340px; min-width:0; margin:0;">
+<div style="margin:24px 0;">
 <iframe data-external="1" frameborder="0" height="520" scrolling="no" src="https://datawrapper.dwcdn.net/aRAbx/2/" style="width:100%; border:0;" title="Glasgow’s rents climbed sharply before levelling off" width="100%"></iframe>
 <p style="font-size:13px; color:#555555; margin-top:6px;"><a href="https://datawrapper.dwcdn.net/aRAbx/2/" rel="noopener" style="color:#923e2c;" target="_blank">Open interactive graphic</a></p>
-</div>
 </div>
 <p>Rental growth has also been highly prominent for those needing larger homes. Over the past year, four-bedroom rents rose by £101, that’s equivalent to an additional £1,212 a year.</p>
 <p>A four-bedroom property now costs an average of £1,868 a month to rent in Scotland, almost double the £939 recorded in 2010. Over the same period, consumer prices rose by just under 60%.</p>
